@@ -1,0 +1,12 @@
+# قواعد تحليل الكود الرسمية من فريق Flutter.
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    # منع طباعة النصوص في الإصدار النهائي.
+    avoid_print: true
